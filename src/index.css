@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter",
+    ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #fbf7f2;
+  --color-ink: #1d1d1f;
+  --color-mute: #86868b;
+  --color-blush: #ffc8d8;
+  --color-peach: #ffd9c9;
+  --color-lilac: #d9ccff;
+  --color-mint: #cdeedd;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-record: record-spin 1.8s linear infinite;
+
+  @keyframes record-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+html,
+body {
+  background-color: var(--color-cream);
+}
+
+body {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Vinyl: fine grooves, plus a soft light sheen across the record */
+.vinyl {
+  background: repeating-radial-gradient(
+    circle at center,
+    #0f0f11 0 2px,
+    #1b1b1e 3px 4px
+  );
+}
+
+.vinyl-sheen {
+  background: conic-gradient(
+    from 30deg,
+    transparent 0 20%,
+    rgb(255 255 255 / 0.1) 25%,
+    transparent 30% 70%,
+    rgb(255 255 255 / 0.1) 75%,
+    transparent 80%
+  );
+}
+
+
